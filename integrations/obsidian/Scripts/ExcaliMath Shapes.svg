@@ -1,0 +1,12 @@
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <g fill="none" stroke="black" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- triangle -->
+    <path d="M14 34 L26 12 L38 34 Z"/>
+    <!-- circle -->
+    <circle cx="58" cy="23" r="12"/>
+    <!-- square -->
+    <rect x="12" y="46" width="24" height="24" rx="2"/>
+    <!-- hexagon -->
+    <path d="M58 44 L68 50 L68 62 L58 68 L48 62 L48 50 Z"/>
+  </g>
+</svg>
